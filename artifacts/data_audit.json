@@ -1,0 +1,19 @@
+{
+  "rows": 100000,
+  "columns": 14,
+  "missing_values": 0,
+  "exact_duplicate_rows": 0,
+  "duplicate_user_courseid_pairs": 5,
+  "unique_course_ids": 9998,
+  "course_ids_with_multiple_names": 9997,
+  "unique_course_names": 20,
+  "unique_catalogue_ids": 20,
+  "time_exceeds_duration": 17237,
+  "users": 43242,
+  "interactions_after_aggregation": 95259,
+  "train_records": 66199,
+  "test_records": 29060,
+  "relevant_test_interactions": 15348,
+  "validation_relevant": 7745,
+  "sparsity_pct": 92.35
+}

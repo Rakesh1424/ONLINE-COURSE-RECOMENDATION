@@ -1,0 +1,6 @@
+parameter,value
+content_weight,0.2
+collaborative_weight,0.8
+selection_metric,NDCG@5 on validation split
+relevance_threshold,4.0
+top_n,5
